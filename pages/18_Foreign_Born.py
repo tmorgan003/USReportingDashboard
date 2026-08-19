@@ -1,4 +1,4 @@
-"""Foreign-Born report — Census Bureau ACS 1-Year Estimates, foreign-born rate by state and year."""
+"""Foreign-Born report, Census Bureau ACS 1-Year Estimates, foreign-born rate by state and year."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("Foreign-Born Population")
-st.caption("Foreign-born share of the population, by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable) — US Census Bureau (data.gov)")
+st.caption("Foreign-born share of the population, by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable), US Census Bureau (data.gov)")
 
 df = load_foreign_born_data()
 years = sorted(df[TIME].unique())

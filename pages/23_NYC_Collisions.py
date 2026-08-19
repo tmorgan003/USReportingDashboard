@@ -1,4 +1,4 @@
-"""NYC Collisions report — NYC Motor Vehicle Collisions, injuries by borough and year."""
+"""NYC Collisions report, NYC Motor Vehicle Collisions, injuries by borough and year."""
 import pandas as pd
 import streamlit as st
 
@@ -26,7 +26,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], boroughs: list[st
 
 
 st.header("NYC Collisions")
-st.caption("Motor vehicle collision injuries by borough and year, 2012-present — NYPD via data.cityofnewyork.us (data.gov)")
+st.caption("Motor vehicle collision injuries by borough and year, 2012-present, NYPD via data.cityofnewyork.us (data.gov)")
 
 df = load_nyc_collisions_data()
 years = sorted(df[TIME].unique())

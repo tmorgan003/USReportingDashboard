@@ -1,4 +1,4 @@
-"""Household Size report — Census Bureau ACS 1-Year Estimates, average household size by state and year."""
+"""Household Size report, Census Bureau ACS 1-Year Estimates, average household size by state and year."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("Household Size")
-st.caption("Average household size by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable) — US Census Bureau (data.gov)")
+st.caption("Average household size by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable), US Census Bureau (data.gov)")
 
 df = load_household_size_data()
 years = sorted(df[TIME].unique())

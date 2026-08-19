@@ -1,4 +1,4 @@
-"""Chicago Crime report — Chicago crime incidents by type and year, 2001-present."""
+"""Chicago Crime report, Chicago crime incidents by type and year, 2001-present."""
 import pandas as pd
 import streamlit as st
 
@@ -26,7 +26,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], types: list[str])
 
 
 st.header("Chicago Crime")
-st.caption("Reported incidents by crime type and year, 2001-present — Chicago Police Department via data.cityofchicago.org (data.gov)")
+st.caption("Reported incidents by crime type and year, 2001-present, Chicago Police Department via data.cityofchicago.org (data.gov)")
 
 df = load_chicago_crime_data()
 years = sorted(df[TIME].unique())

@@ -1,4 +1,4 @@
-"""US Reporting Dashboard — entry point. Sets up the categorized nav and dispatches to pages/."""
+"""US Reporting Dashboard, entry point. Sets up the categorized nav and dispatches to pages/."""
 import streamlit as st
 
 from common import inject_nav_colors, inject_style, render_header
@@ -9,7 +9,10 @@ render_header()
 inject_nav_colors()
 
 pg = st.navigation(expanded=True, pages={
-    "": [st.Page("pages/0_Overview.py", title="Home", default=True)],
+    "": [
+        st.Page("pages/0_Overview.py", title="Home", default=True),
+        st.Page("pages/41_Settings.py", title="Settings"),
+    ],
     "Population & Society": [
         st.Page("pages/4_Baby_Names.py", title="Baby Names"),
         st.Page("pages/8_County_Population.py", title="County Population"),
@@ -43,5 +46,26 @@ pg = st.navigation(expanded=True, pages={
     ],
     "Federal Finance": [st.Page("pages/25_Treasury_Debt.py", title="Treasury Debt")],
     "Just for Fun": [st.Page("pages/3_Powerball.py", title="Powerball")],
+    "International Development": [
+        st.Page("pages/30_CO2_Emissions.py", title="CO2 Emissions"),
+        st.Page("pages/26_GDP_per_Capita.py", title="GDP per Capita"),
+        st.Page("pages/28_Life_Expectancy.py", title="Life Expectancy"),
+        st.Page("pages/29_Primary_Enrollment.py", title="Primary Enrollment"),
+        st.Page("pages/27_World_Population.py", title="World Population"),
+    ],
+    "Global Health": [
+        st.Page("pages/31_Maternal_Mortality.py", title="Maternal Mortality"),
+        st.Page("pages/33_Measles_Vaccine_Coverage.py", title="Measles Vaccine Coverage"),
+        st.Page("pages/35_NCD_Mortality_Risk.py", title="NCD Mortality Risk"),
+        st.Page("pages/34_Physicians_Density.py", title="Physicians Density"),
+        st.Page("pages/32_TB_Treatment_Coverage.py", title="TB Treatment Coverage"),
+    ],
+    "Labor & Prices": [
+        st.Page("pages/37_BLS_CPI_by_Category.py", title="CPI by Category"),
+        st.Page("pages/39_BLS_Earnings_by_Sector.py", title="Earnings by Sector"),
+        st.Page("pages/38_BLS_Employment_by_Sector.py", title="Employment by Sector"),
+        st.Page("pages/40_BLS_Productivity_by_Sector.py", title="Productivity by Sector"),
+        st.Page("pages/36_BLS_Unemployment_by_Group.py", title="Unemployment by Group"),
+    ],
 })
 pg.run()

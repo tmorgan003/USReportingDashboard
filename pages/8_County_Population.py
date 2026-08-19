@@ -1,4 +1,4 @@
-"""County Population report — Census Bureau ACS 5-Year Estimates, via the geography (county) endpoint."""
+"""County Population report, Census Bureau ACS 5-Year Estimates, via the geography (county) endpoint."""
 import pandas as pd
 import streamlit as st
 
@@ -27,7 +27,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("County Population")
-st.caption("County-level population, ACS 5-Year Estimates 2018-2023 — US Census Bureau geography API (data.gov)")
+st.caption("County-level population, ACS 5-Year Estimates 2018-2023, US Census Bureau geography API (data.gov)")
 
 df = load_county_population_data()
 years = sorted(df[TIME].unique())

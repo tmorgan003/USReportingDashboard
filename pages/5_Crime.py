@@ -1,4 +1,4 @@
-"""Crime report — LA Crime Data from 2020 to Present (LAPD, via data.lacity.org)."""
+"""Crime report, LA Crime Data from 2020 to Present (LAPD, via data.lacity.org)."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], areas: list[str])
 
 
 st.header("LA Crime")
-st.caption("Reported incidents by LAPD area and year, 2020-present — data.lacity.org (data.gov)")
+st.caption("Reported incidents by LAPD area and year, 2020-present, data.lacity.org (data.gov)")
 
 df = load_crime_data()
 years = sorted(df[TIME].unique())

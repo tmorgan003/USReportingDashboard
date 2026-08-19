@@ -1,4 +1,4 @@
-"""Baby Names report — SSA Baby Names from Social Security Card Applications, National Data."""
+"""Baby Names report, SSA Baby Names from Social Security Card Applications, National Data."""
 import pandas as pd
 import streamlit as st
 
@@ -25,7 +25,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], names: list[str])
 
 
 st.header("Baby Names")
-st.caption("Names from Social Security card applications, 1880-present — SSA (data.gov)")
+st.caption("Names from Social Security card applications, 1880-present, SSA (data.gov)")
 
 df = load_baby_names_data()
 years = sorted(df[TIME].unique())
@@ -50,7 +50,7 @@ cols = st.columns(5)
 cols[0].metric("Total Births", f"{k['total']:,.0f}",
                 delta=(f"{k['yoy_pct']:+.1f}% vs {k['prior']}" if k["yoy_pct"] is not None else None))
 cols[1].metric("Most Common Name", k["top_cat"])
-cols[2].metric("Most Unique Name", most_unique_name, help=f"Lowest total births in the selected period ({most_unique_count:,.0f}) — SSA omits names given to fewer than 5 babies in a year.")
+cols[2].metric("Most Unique Name", most_unique_name, help=f"Lowest total births in the selected period ({most_unique_count:,.0f}), SSA omits names given to fewer than 5 babies in a year.")
 cols[3].metric("Distinct Names", f"{k['cat_count']:,}")
 cols[4].metric("Name-Year Records", f"{k['record_count']:,}")
 

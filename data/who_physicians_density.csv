@@ -1,0 +1,612 @@
+Country,Year,Physicians per 10000
+Finland,2023,28.75
+South Africa,2014,7.4
+Pakistan,2015,8.5
+Singapore,2015,21.4
+Thailand,2016,4.44
+Spain,2020,45.36
+Malaysia,2023,23.41
+Greece,2022,65.76
+Spain,2015,38.26
+Greece,2020,61.86
+Malaysia,2010,11.51
+Portugal,2023,60.22
+France,2012,31.39
+Portugal,2011,41.23
+Australia,2012,32.93
+Chile,2021,29.79
+Philippines,2017,6.6
+Portugal,2014,45.62
+Spain,2016,38.03
+Thailand,2022,5.45
+United Arab Emirates,2020,28.3
+"Korea, Rep.",2020,25.07
+Germany,2019,43.69
+China,2022,26.12
+Bangladesh,2015,4.76
+Philippines,2015,6.09
+India,2016,7.48
+New Zealand,2016,31.15
+India,2010,6.65
+Colombia,2013,17.21
+Netherlands,2023,38.68
+Switzerland,2016,42.5
+Bangladesh,2020,6.61
+Mexico,2010,20.07
+Bangladesh,2022,7.17
+Turkiye,2013,17.51
+Kenya,2021,0.98
+Chile,2020,27.98
+South Africa,2023,8.16
+New Zealand,2021,35.31
+India,2020,9.04
+Philippines,2018,6.95
+France,2016,32.0
+Germany,2013,40.15
+Ireland,2018,32.76
+Poland,2015,23.11
+Nigeria,2023,3.8
+Colombia,2018,21.46
+Colombia,2020,22.97
+Japan,2020,25.92
+Canada,2020,24.15
+Ethiopia,2022,1.05
+Colombia,2019,22.15
+Sweden,2012,39.67
+Australia,2016,35.57
+Germany,2014,40.88
+Netherlands,2010,29.36
+Germany,2016,41.66
+Canada,2023,28.19
+Ireland,2011,41.08
+"Iran, Islamic Rep.",2014,14.3
+United States,2017,25.56
+Denmark,2023,45.3
+Russian Federation,2016,39.64
+Canada,2018,24.11
+Switzerland,2021,44.35
+China,2010,14.6
+Kenya,2018,1.6
+Argentina,2022,54.16
+Austria,2014,50.48
+Malaysia,2019,20.21
+Norway,2014,44.29
+Sweden,2016,42.33
+Finland,2013,26.52
+Russian Federation,2017,40.58
+Russian Federation,2018,40.97
+Ethiopia,2020,1.02
+Australia,2017,36.56
+Italy,2010,37.63
+Saudi Arabia,2020,30.76
+Bangladesh,2017,5.35
+Russian Federation,2022,51.11
+Colombia,2012,16.27
+United Arab Emirates,2017,25.02
+Pakistan,2017,9.32
+Israel,2021,36.36
+Australia,2019,38.08
+Greece,2018,61.05
+United Kingdom,2022,32.31
+Greece,2021,63.66
+Bangladesh,2011,3.73
+Ethiopia,2021,1.0
+Australia,2013,33.56
+Spain,2023,44.29
+Spain,2021,44.59
+Ireland,2019,33.17
+Germany,2015,41.2
+France,2017,32.17
+China,2023,28.19
+Malaysia,2018,18.58
+India,2019,8.89
+Sweden,2021,44.08
+Turkiye,2021,21.18
+Italy,2020,39.7
+New Zealand,2010,26.25
+Poland,2014,22.92
+Malaysia,2022,22.9
+China,2020,23.85
+Switzerland,2017,42.97
+Belgium,2011,29.15
+Norway,2013,43.06
+Belgium,2013,29.57
+Saudi Arabia,2019,30.96
+India,2023,9.39
+Philippines,2011,5.54
+Thailand,2015,4.53
+Singapore,2014,20.37
+Ethiopia,2019,0.89
+France,2019,32.43
+Italy,2014,38.88
+Austria,2015,50.98
+Switzerland,2020,43.88
+Pakistan,2023,9.71
+Turkiye,2017,18.05
+Argentina,2020,52.85
+Kenya,2014,1.99
+"Korea, Rep.",2023,26.63
+Germany,2020,44.43
+Belgium,2018,31.29
+Switzerland,2023,45.59
+"Korea, Rep.",2010,20.16
+Greece,2010,57.56
+Russian Federation,2011,42.2
+"Iran, Islamic Rep.",2015,10.95
+India,2022,9.18
+Argentina,2014,49.15
+Indonesia,2018,4.21
+Thailand,2019,5.48
+Italy,2015,38.48
+Viet Nam,2012,8.24
+Argentina,2012,48.12
+Bangladesh,2023,7.22
+Belgium,2017,30.83
+China,2013,16.58
+"Egypt, Arab Rep.",2014,7.3
+Denmark,2011,37.89
+United States,2020,25.71
+"Iran, Islamic Rep.",2023,18.11
+Norway,2010,41.14
+Singapore,2012,18.22
+Singapore,2013,19.2
+United Arab Emirates,2015,23.61
+Pakistan,2011,7.48
+Saudi Arabia,2012,22.73
+Israel,2022,36.87
+Chile,2010,14.23
+Bangladesh,2021,6.77
+Chile,2022,31.78
+Sweden,2010,38.08
+Saudi Arabia,2015,24.44
+China,2016,18.88
+Israel,2020,35.67
+Denmark,2014,38.77
+Italy,2017,39.99
+China,2019,22.55
+Japan,2010,22.12
+Norway,2019,45.78
+Turkiye,2019,18.84
+Belgium,2021,32.52
+Bangladesh,2010,3.52
+United Kingdom,2012,26.9
+United States,2013,25.3
+Austria,2011,48.53
+Finland,2010,25.02
+South Africa,2017,7.75
+India,2015,7.23
+Colombia,2022,24.62
+Australia,2023,42.28
+United Kingdom,2019,29.32
+"Iran, Islamic Rep.",2017,10.71
+Japan,2012,22.83
+United States,2011,24.44
+Portugal,2010,39.82
+United States,2010,24.19
+New Zealand,2013,28.22
+Saudi Arabia,2014,23.71
+"Korea, Rep.",2013,21.75
+Colombia,2015,18.81
+Finland,2012,26.02
+Argentina,2017,50.81
+Australia,2015,34.86
+Norway,2012,42.32
+Nigeria,2021,3.86
+Germany,2011,38.49
+Belgium,2020,32.14
+Malaysia,2012,13.05
+Sweden,2022,44.74
+Bangladesh,2012,3.9
+Denmark,2021,44.98
+South Africa,2012,7.15
+Turkiye,2012,17.26
+Belgium,2015,30.17
+Canada,2022,28.14
+Norway,2018,44.66
+Saudi Arabia,2011,22.7
+Sweden,2017,42.69
+Israel,2014,34.42
+"Egypt, Arab Rep.",2016,7.63
+Israel,2018,34.77
+Denmark,2016,39.99
+Singapore,2020,24.95
+Sweden,2015,41.74
+United States,2014,25.39
+Argentina,2021,53.62
+South Africa,2015,7.63
+Portugal,2022,58.7
+United States,2022,26.54
+Austria,2017,51.56
+Malaysia,2011,12.55
+Norway,2020,46.82
+Ireland,2022,33.62
+India,2012,6.91
+Portugal,2015,47.48
+Spain,2014,37.81
+Spain,2019,43.76
+United Arab Emirates,2019,27.1
+United Arab Emirates,2021,27.86
+Italy,2011,38.35
+Mexico,2017,24.09
+Russian Federation,2012,40.03
+Indonesia,2020,6.2
+Denmark,2017,41.09
+Israel,2012,35.03
+Belgium,2016,30.74
+Greece,2015,59.02
+Turkiye,2022,22.36
+Singapore,2011,17.5
+Argentina,2015,49.69
+Singapore,2022,26.25
+Greece,2013,58.11
+Spain,2012,38.04
+Austria,2018,95.42
+Portugal,2016,49.3
+Canada,2021,24.44
+Poland,2010,21.84
+France,2015,31.84
+Brazil,2021,21.91
+Malaysia,2015,14.89
+New Zealand,2019,33.7
+China,2011,14.85
+Mexico,2013,21.64
+Netherlands,2012,32.23
+Belgium,2010,29.09
+India,2017,7.66
+Chile,2016,22.86
+United Arab Emirates,2016,24.58
+Denmark,2022,44.8
+Russian Federation,2020,38.07
+Chile,2019,26.27
+"Korea, Rep.",2012,20.99
+Finland,2020,28.56
+Philippines,2012,5.64
+New Zealand,2014,28.89
+South Africa,2011,7.09
+Switzerland,2015,41.96
+Sweden,2013,40.43
+New Zealand,2017,32.53
+Norway,2023,49.75
+Viet Nam,2019,9.9
+Russian Federation,2019,41.65
+Singapore,2016,22.12
+"Egypt, Arab Rep.",2020,11.11
+Malaysia,2013,15.55
+Pakistan,2014,8.18
+"Egypt, Arab Rep.",2015,7.63
+Bangladesh,2016,4.89
+Chile,2011,15.75
+Italy,2013,38.73
+Italy,2022,53.11
+United States,2016,25.4
+Denmark,2019,42.51
+"Korea, Rep.",2011,20.63
+United Kingdom,2020,30.28
+Russian Federation,2021,50.87
+South Africa,2016,7.53
+Viet Nam,2020,8.56
+Ireland,2020,34.58
+Israel,2011,35.2
+United Kingdom,2016,27.73
+Denmark,2018,41.96
+Israel,2015,34.31
+Viet Nam,2010,7.14
+Philippines,2020,7.52
+Greece,2014,58.67
+Spain,2010,37.37
+India,2013,7.09
+Saudi Arabia,2010,22.44
+"Korea, Rep.",2018,23.86
+Belgium,2012,29.33
+Sweden,2018,43.22
+Argentina,2023,50.88
+United Arab Emirates,2022,29.15
+Poland,2019,32.79
+South Africa,2021,7.81
+United States,2012,24.74
+Bangladesh,2019,6.3
+Chile,2013,18.68
+Italy,2023,53.06
+Colombia,2017,20.69
+Colombia,2010,16.9
+Ireland,2013,39.27
+Mexico,2020,24.25
+"Korea, Rep.",2016,22.9
+United Kingdom,2015,27.67
+China,2017,20.03
+Norway,2017,43.46
+Pakistan,2019,10.49
+"Korea, Rep.",2017,23.43
+France,2023,40.09
+Germany,2017,42.26
+Israel,2010,35.15
+Germany,2022,45.34
+"Egypt, Arab Rep.",2019,6.97
+Spain,2011,38.14
+Portugal,2017,51.03
+New Zealand,2022,36.11
+Ireland,2023,38.75
+New Zealand,2011,26.55
+Belgium,2023,33.91
+France,2021,38.87
+South Africa,2018,7.42
+Nigeria,2018,3.64
+South Africa,2020,7.25
+Singapore,2021,26.04
+Bangladesh,2013,4.12
+Finland,2017,27.61
+Thailand,2013,3.86
+Poland,2013,22.28
+Denmark,2012,38.37
+United Kingdom,2013,27.02
+Mexico,2018,24.56
+Switzerland,2010,38.08
+Thailand,2012,3.65
+Mexico,2015,23.4
+Germany,2021,45.03
+Spain,2017,38.54
+Finland,2016,27.46
+Pakistan,2013,7.95
+Singapore,2010,16.72
+Argentina,2018,51.52
+Netherlands,2019,37.13
+Finland,2014,26.91
+Malaysia,2016,15.76
+Australia,2021,39.76
+"Korea, Rep.",2021,25.17
+Chile,2017,24.3
+Kenya,2020,0.74
+Chile,2012,17.35
+Singapore,2023,26.7
+Russian Federation,2013,39.87
+Turkiye,2010,16.83
+Turkiye,2011,16.98
+Belgium,2014,29.75
+Spain,2022,43.27
+France,2013,31.56
+United Kingdom,2011,26.82
+Austria,2012,49.04
+Poland,2012,22.23
+Portugal,2021,57.11
+Israel,2017,34.3
+Kenya,2023,2.89
+Poland,2011,22.04
+Israel,2019,35.21
+Mexico,2014,22.37
+United Kingdom,2017,28.02
+Singapore,2019,23.76
+France,2014,31.69
+Kenya,2010,1.71
+Mexico,2019,24.6
+Poland,2016,23.97
+Saudi Arabia,2023,34.06
+Italy,2018,39.87
+Austria,2010,48.07
+Mexico,2012,21.2
+Netherlands,2020,38.05
+Russian Federation,2015,39.25
+Brazil,2017,21.98
+Nigeria,2019,3.56
+Greece,2012,57.78
+Italy,2021,52.4
+Turkiye,2016,17.74
+Chile,2018,25.69
+Greece,2019,61.63
+France,2018,32.14
+Ireland,2021,40.28
+Australia,2018,37.26
+United Arab Emirates,2010,17.49
+Finland,2019,28.15
+Greece,2011,57.74
+Australia,2022,40.86
+Singapore,2018,23.15
+Japan,2022,26.49
+Austria,2016,51.07
+Finland,2015,26.98
+Philippines,2021,7.92
+Greece,2023,67.12
+Austria,2023,55.15
+Mexico,2011,21.09
+Pakistan,2010,7.27
+Russian Federation,2010,49.73
+Netherlands,2011,31.03
+Mexico,2021,25.41
+Viet Nam,2017,7.81
+Pakistan,2021,11.6
+Spain,2018,39.96
+United States,2015,25.37
+Saudi Arabia,2016,24.66
+Poland,2017,23.6
+Thailand,2020,5.09
+Saudi Arabia,2021,32.0
+Australia,2020,38.95
+United States,2018,25.42
+Thailand,2023,5.91
+Kenya,2022,2.36
+Poland,2022,34.24
+Switzerland,2019,43.49
+India,2018,8.4
+China,2012,15.62
+Turkiye,2018,18.14
+New Zealand,2018,33.11
+Finland,2022,28.66
+Austria,2020,53.16
+Indonesia,2017,3.73
+Indonesia,2019,4.62
+Nigeria,2022,3.86
+Italy,2019,40.24
+Netherlands,2018,36.32
+Austria,2019,52.91
+Bangladesh,2018,5.73
+China,2021,25.17
+Singapore,2017,22.63
+Philippines,2010,5.43
+Argentina,2019,52.32
+France,2010,33.45
+Malaysia,2021,22.68
+Israel,2013,34.72
+Brazil,2019,23.51
+Colombia,2011,15.08
+Netherlands,2016,35.01
+Israel,2023,37.97
+Viet Nam,2015,7.95
+Thailand,2017,4.97
+Sweden,2011,38.88
+Saudi Arabia,2017,26.76
+Germany,2012,39.22
+Colombia,2021,23.78
+Germany,2010,37.57
+United Arab Emirates,2014,22.32
+Greece,2017,60.67
+India,2021,9.2
+New Zealand,2015,30.31
+South Africa,2010,7.05
+"Egypt, Arab Rep.",2021,11.8
+Colombia,2016,19.8
+Greece,2016,61.22
+Saudi Arabia,2022,34.82
+South Africa,2019,7.79
+Ethiopia,2018,0.75
+"Egypt, Arab Rep.",2017,7.43
+Japan,2018,24.85
+South Africa,2022,7.94
+Italy,2012,38.1
+Ireland,2017,32.56
+Netherlands,2021,38.75
+Portugal,2020,55.76
+Viet Nam,2014,7.83
+United Kingdom,2010,26.45
+Switzerland,2011,38.32
+Australia,2014,34.32
+Malaysia,2020,21.83
+Indonesia,2022,6.81
+Denmark,2015,39.3
+Chile,2023,33.34
+Sweden,2020,43.22
+Netherlands,2014,33.92
+United States,2019,25.65
+United Arab Emirates,2023,29.92
+Austria,2013,49.95
+United Kingdom,2014,27.38
+United Kingdom,2023,33.54
+Thailand,2014,4.35
+Chile,2014,20.16
+Switzerland,2018,43.38
+Brazil,2023,23.57
+Colombia,2023,25.37
+Austria,2022,54.32
+Poland,2018,23.41
+Indonesia,2015,2.7
+Norway,2015,40.91
+Japan,2016,24.23
+Philippines,2019,7.32
+Turkiye,2023,23.4
+Turkiye,2020,19.89
+Switzerland,2022,44.77
+Portugal,2018,52.76
+New Zealand,2012,27.13
+Russian Federation,2014,41.2
+Thailand,2021,5.41
+Poland,2020,33.03
+Ireland,2016,31.93
+Australia,2010,33.45
+Switzerland,2012,39.15
+Denmark,2010,37.26
+Mexico,2016,23.45
+New Zealand,2020,34.42
+Switzerland,2013,40.39
+China,2018,21.22
+Argentina,2016,50.12
+Ireland,2015,31.19
+Saudi Arabia,2013,24.26
+Finland,2021,28.55
+Sweden,2014,41.09
+Viet Nam,2021,11.07
+Turkiye,2015,17.65
+China,2014,17.11
+United Arab Emirates,2012,18.01
+Ireland,2010,41.32
+Malaysia,2017,17.87
+Denmark,2020,43.77
+Thailand,2010,3.83
+Italy,2016,39.63
+Sweden,2019,42.88
+Portugal,2013,43.99
+Viet Nam,2018,8.81
+Spain,2013,37.91
+Netherlands,2017,35.65
+Turkiye,2014,17.38
+Germany,2023,45.93
+Pakistan,2018,9.17
+Poland,2021,34.15
+Bangladesh,2014,4.78
+Indonesia,2012,1.97
+United States,2021,26.04
+Netherlands,2013,32.82
+India,2014,7.15
+"Egypt, Arab Rep.",2018,7.16
+Norway,2016,42.2
+Chile,2015,21.38
+Norway,2021,47.68
+China,2015,17.97
+Malaysia,2014,14.84
+Ethiopia,2023,1.43
+Nigeria,2013,3.63
+United Arab Emirates,2011,17.86
+United Kingdom,2018,28.28
+Indonesia,2021,6.88
+Saudi Arabia,2018,28.99
+Thailand,2018,5.18
+Pakistan,2016,8.9
+France,2022,39.35
+India,2011,7.31
+Kenya,2013,1.93
+Philippines,2014,5.89
+"Korea, Rep.",2019,24.58
+France,2020,38.37
+Norway,2022,49.08
+Argentina,2013,48.71
+South Africa,2013,7.29
+France,2011,31.24
+Pakistan,2012,7.75
+United Arab Emirates,2018,26.05
+Kenya,2011,1.77
+United Kingdom,2021,31.6
+New Zealand,2023,36.8
+Germany,2018,42.87
+Mexico,2022,25.88
+Israel,2016,34.22
+Belgium,2019,31.63
+Kenya,2012,1.84
+Nigeria,2016,4.28
+Indonesia,2010,2.39
+Finland,2018,27.77
+Canada,2019,24.18
+"Iran, Islamic Rep.",2018,15.05
+"Korea, Rep.",2015,22.42
+Poland,2023,36.49
+Netherlands,2015,34.57
+Mexico,2023,27.52
+Australia,2011,32.96
+"Korea, Rep.",2014,22.1
+Japan,2014,23.54
+Finland,2011,25.41
+Brazil,2013,19.06
+Brazil,2011,18.7
+Philippines,2013,5.74
+Indonesia,2023,5.24
+Austria,2021,54.02
+Switzerland,2014,41.25
+Viet Nam,2016,8.25
+Portugal,2019,54.22
+Ireland,2014,30.12
+Philippines,2016,6.31
+Netherlands,2022,38.96
+Belgium,2022,32.74
+Denmark,2013,38.49
+Colombia,2014,18.06
+"Korea, Rep.",2022,26.1
+Ireland,2012,38.9
+United Arab Emirates,2013,20.45
+Portugal,2012,42.41
+Norway,2011,41.88

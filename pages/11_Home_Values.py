@@ -1,4 +1,4 @@
-"""Home Values report — Census Bureau ACS 1-Year Estimates, median home value by state and year."""
+"""Home Values report, Census Bureau ACS 1-Year Estimates, median home value by state and year."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("Home Values")
-st.caption("Median home value by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable) — US Census Bureau (data.gov)")
+st.caption("Median home value by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable), US Census Bureau (data.gov)")
 
 df = load_home_values_data()
 years = sorted(df[TIME].unique())

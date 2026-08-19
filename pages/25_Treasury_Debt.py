@@ -1,4 +1,4 @@
-"""Treasury Debt report — US national debt by category and year, 1993-present."""
+"""Treasury Debt report, US national debt by category and year, 1993-present."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], categories: list[
 
 
 st.header("Treasury Debt")
-st.caption("US national debt (year-end) by category, 1993-present — US Treasury Fiscal Data API (data.gov)")
+st.caption("US national debt (year-end) by category, 1993-present, US Treasury Fiscal Data API (data.gov)")
 
 df = load_treasury_debt_data()
 years = sorted(df[TIME].unique())
@@ -41,7 +41,7 @@ if filtered.empty:
     st.warning("No data for the selected filters. Try widening the year range or clearing the category filter.")
     st.stop()
 
-# debt is a stock, not a flow — summing it across years would produce a meaningless
+# debt is a stock, not a flow, summing it across years would produce a meaningless
 # multi-year total, so the headline is the latest year-end snapshot instead
 k = compute_kpis(filtered, all_time, TIME, CAT, MEASURE, year_range)
 latest_total = filtered.loc[filtered[TIME] == filtered[TIME].max(), MEASURE].sum()

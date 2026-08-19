@@ -1,4 +1,4 @@
-"""Public Transit report — Census Bureau ACS 1-Year Estimates, public transit commute share by state and year."""
+"""Public Transit report, Census Bureau ACS 1-Year Estimates, public transit commute share by state and year."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("Public Transit")
-st.caption("Share of commuters using public transportation, by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable) — US Census Bureau (data.gov)")
+st.caption("Share of commuters using public transportation, by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable), US Census Bureau (data.gov)")
 
 df = load_public_transit_data()
 years = sorted(df[TIME].unique())

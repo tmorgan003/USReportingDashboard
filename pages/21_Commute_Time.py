@@ -1,4 +1,4 @@
-"""Commute Time report — Census Bureau ACS 1-Year Estimates, mean commute time by state and year."""
+"""Commute Time report, Census Bureau ACS 1-Year Estimates, mean commute time by state and year."""
 import pandas as pd
 import streamlit as st
 
@@ -24,7 +24,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("Commute Time")
-st.caption("Mean travel time to work (minutes) by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable) — US Census Bureau (data.gov)")
+st.caption("Mean travel time to work (minutes) by state, ACS 1-Year Estimates (2015-2023, 2020 unavailable), US Census Bureau (data.gov)")
 
 df = load_commute_time_data()
 years = sorted(df[TIME].unique())

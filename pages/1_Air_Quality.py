@@ -1,4 +1,4 @@
-"""Air Quality report — EPA Annual AQI by County, 2015-2024."""
+"""Air Quality report, EPA Annual AQI by County, 2015-2024."""
 import pandas as pd
 import streamlit as st
 
@@ -34,7 +34,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], states: list[str]
 
 
 st.header("Air Quality")
-st.caption("County-level Air Quality Index (AQI) trends, 2015-2024 — EPA Air Quality System (data.gov)")
+st.caption("County-level Air Quality Index (AQI) trends, 2015-2024, EPA Air Quality System (data.gov)")
 
 df = load_air_quality_data()
 years = sorted(df[TIME].unique())

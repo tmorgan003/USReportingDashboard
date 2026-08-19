@@ -1,4 +1,4 @@
-"""Powerball report — NY Lottery Powerball Winning Numbers, 2010-present."""
+"""Powerball report, NY Lottery Powerball Winning Numbers, 2010-present."""
 import pandas as pd
 import streamlit as st
 
@@ -28,7 +28,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], numbers: list[str
 
 
 st.header("Powerball Drawings")
-st.caption("NY Lottery Powerball winning numbers and Power Play multiplier, 2010-present — data.gov")
+st.caption("NY Lottery Powerball winning numbers and Power Play multiplier, 2010-present, data.gov")
 
 df = load_powerball_data()
 years = sorted(df[TIME].unique())

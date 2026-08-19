@@ -1,4 +1,4 @@
-"""Electric Vehicles report — WA State Electric Vehicle Population Data."""
+"""Electric Vehicles report, WA State Electric Vehicle Population Data."""
 import pandas as pd
 import streamlit as st
 
@@ -29,7 +29,7 @@ def filter_data(df: pd.DataFrame, time_range: tuple[int, int], counties: list[st
 
 
 st.header("Electric Vehicles")
-st.caption("Washington State registered EV population by county and model year — WA State DOL (data.gov)")
+st.caption("Washington State registered EV population by county and model year, WA State DOL (data.gov)")
 
 df = load_electric_vehicles_data()
 years = sorted(df[TIME].unique())

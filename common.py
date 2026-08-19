@@ -4,7 +4,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-# dataviz reference palette, dark-surface column (validated categorical order + hue) — for chart data encoding only
+# dataviz reference palette, dark-surface column (validated categorical order + hue), for chart data encoding only
 CATEGORICAL = ["#3987e5", "#d95926", "#199e70", "#c98500", "#d55181", "#008300", "#9085e9", "#e66767"]
 BLUE = "#3987e5"
 MUTED = "#c3c2b7"
@@ -12,7 +12,7 @@ ACCENT = "#e66767"
 SURFACE = "#1a1a19"
 GRID = "#2c2c2a"
 
-# confirmed brand palette (PRODUCT.md) — for product-identity color, e.g. nav wayfinding.
+# confirmed brand palette (PRODUCT.md), for product-identity color, e.g. nav wayfinding.
 # #086788 and #694d75 are lightened from the brand hex (kept hue, raised lightness) to clear
 # 3:1 contrast against the dark sidebar surface (#1a1a19); the other three pass as given.
 NAV_CATEGORY_COLORS = {
@@ -23,6 +23,9 @@ NAV_CATEGORY_COLORS = {
     "Public Safety": "#825f91",
     "Federal Finance": "#439775",
     "Just for Fun": "#da4167",
+    "International Development": "#09769b",
+    "Global Health": "#825f91",
+    "Labor & Prices": "#f1ecce",
 }
 
 
