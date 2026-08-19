@@ -1,0 +1,677 @@
+State,Year,Median Household Income
+Alabama,2010,40474.0
+Alaska,2010,64576.0
+Arizona,2010,46789.0
+Arkansas,2010,38307.0
+California,2010,57708.0
+Colorado,2010,54046.0
+Connecticut,2010,64032.0
+Delaware,2010,55847.0
+District of Columbia,2010,60903.0
+Florida,2010,44409.0
+Georgia,2010,46430.0
+Hawaii,2010,63030.0
+Idaho,2010,43490.0
+Illinois,2010,52972.0
+Indiana,2010,44613.0
+Iowa,2010,47961.0
+Kansas,2010,48257.0
+Kentucky,2010,40062.0
+Louisiana,2010,42505.0
+Maine,2010,45815.0
+Maryland,2010,68854.0
+Massachusetts,2010,62072.0
+Michigan,2010,45413.0
+Minnesota,2010,55459.0
+Mississippi,2010,36851.0
+Missouri,2010,44301.0
+Montana,2010,42666.0
+Nebraska,2010,48408.0
+Nevada,2010,51001.0
+New Hampshire,2010,61042.0
+New Jersey,2010,67681.0
+New Mexico,2010,42090.0
+New York,2010,54148.0
+North Carolina,2010,43326.0
+North Dakota,2010,48670.0
+Ohio,2010,45090.0
+Oklahoma,2010,42072.0
+Oregon,2010,46560.0
+Pennsylvania,2010,49288.0
+Rhode Island,2010,52254.0
+South Carolina,2010,42018.0
+South Dakota,2010,45904.0
+Tennessee,2010,41461.0
+Texas,2010,48615.0
+Utah,2010,54744.0
+Vermont,2010,49406.0
+Virginia,2010,60674.0
+Washington,2010,55631.0
+West Virginia,2010,38218.0
+Wisconsin,2010,49001.0
+Wyoming,2010,53512.0
+Puerto Rico,2010,18862.0
+Alabama,2011,41415.0
+Alaska,2011,67825.0
+Arizona,2011,46709.0
+Arkansas,2011,38758.0
+California,2011,57287.0
+Colorado,2011,55387.0
+Connecticut,2011,65753.0
+Delaware,2011,58814.0
+District of Columbia,2011,63124.0
+Florida,2011,44299.0
+Georgia,2011,46007.0
+Hawaii,2011,61821.0
+Idaho,2011,43341.0
+Illinois,2011,53234.0
+Indiana,2011,46438.0
+Iowa,2011,49427.0
+Kansas,2011,48964.0
+Kentucky,2011,41141.0
+Louisiana,2011,41734.0
+Maine,2011,46033.0
+Maryland,2011,70004.0
+Massachusetts,2011,62859.0
+Michigan,2011,45981.0
+Minnesota,2011,56954.0
+Mississippi,2011,36919.0
+Missouri,2011,45247.0
+Montana,2011,44222.0
+Nebraska,2011,50296.0
+Nevada,2011,48927.0
+New Hampshire,2011,62647.0
+New Jersey,2011,67458.0
+New Mexico,2011,41963.0
+New York,2011,55246.0
+North Carolina,2011,43916.0
+North Dakota,2011,51704.0
+Ohio,2011,45749.0
+Oklahoma,2011,43225.0
+Oregon,2011,46816.0
+Pennsylvania,2011,50228.0
+Rhode Island,2011,53636.0
+South Carolina,2011,42367.0
+South Dakota,2011,48321.0
+Tennessee,2011,41693.0
+Texas,2011,49392.0
+Utah,2011,55869.0
+Vermont,2011,52776.0
+Virginia,2011,61882.0
+Washington,2011,56835.0
+West Virginia,2011,38482.0
+Wisconsin,2011,50395.0
+Wyoming,2011,56322.0
+Puerto Rico,2011,18660.0
+Alabama,2012,41574.0
+Alaska,2012,67712.0
+Arizona,2012,47826.0
+Arkansas,2012,40112.0
+California,2012,58328.0
+Colorado,2012,56765.0
+Delaware,2012,58415.0
+District of Columbia,2012,66583.0
+Connecticut,2012,67276.0
+Florida,2012,45040.0
+Georgia,2012,47209.0
+Idaho,2012,45489.0
+Hawaii,2012,66259.0
+Illinois,2012,55137.0
+Indiana,2012,46974.0
+Iowa,2012,50957.0
+Kansas,2012,50241.0
+Kentucky,2012,41724.0
+Louisiana,2012,42944.0
+Maine,2012,46709.0
+Maryland,2012,71122.0
+Massachusetts,2012,65339.0
+Michigan,2012,46859.0
+Minnesota,2012,58906.0
+Mississippi,2012,37095.0
+Missouri,2012,45321.0
+Montana,2012,45076.0
+Nebraska,2012,50723.0
+Nevada,2012,49760.0
+New Hampshire,2012,63280.0
+New Jersey,2012,69667.0
+New Mexico,2012,42558.0
+New York,2012,56448.0
+North Carolina,2012,45150.0
+North Dakota,2012,53585.0
+Ohio,2012,46829.0
+Oklahoma,2012,44312.0
+Oregon,2012,49161.0
+Pennsylvania,2012,51230.0
+Rhode Island,2012,54554.0
+South Carolina,2012,43107.0
+South Dakota,2012,48362.0
+Tennessee,2012,42764.0
+Texas,2012,50740.0
+Vermont,2012,52977.0
+Utah,2012,57049.0
+Virginia,2012,61741.0
+Washington,2012,57573.0
+West Virginia,2012,40196.0
+Wisconsin,2012,51059.0
+Wyoming,2012,54901.0
+Puerto Rico,2012,19429.0
+Mississippi,2013,37963.0
+Missouri,2013,46931.0
+Montana,2013,46972.0
+Nebraska,2013,51440.0
+Nevada,2013,51230.0
+New Hampshire,2013,64230.0
+New Jersey,2013,70165.0
+New Mexico,2013,43872.0
+New York,2013,57369.0
+North Carolina,2013,45906.0
+North Dakota,2013,55759.0
+Ohio,2013,48081.0
+Oklahoma,2013,45690.0
+Oregon,2013,50251.0
+Pennsylvania,2013,52007.0
+Rhode Island,2013,55902.0
+South Carolina,2013,44163.0
+South Dakota,2013,48947.0
+Tennessee,2013,44297.0
+Texas,2013,51704.0
+Vermont,2013,52578.0
+Utah,2013,59770.0
+Virginia,2013,62666.0
+Washington,2013,58405.0
+West Virginia,2013,41253.0
+Wisconsin,2013,51467.0
+Wyoming,2013,58752.0
+Puerto Rico,2013,19183.0
+Alabama,2013,42849.0
+Alaska,2013,72237.0
+Arizona,2013,48510.0
+Arkansas,2013,40511.0
+California,2013,60190.0
+Colorado,2013,58823.0
+Delaware,2013,57846.0
+District of Columbia,2013,67572.0
+Connecticut,2013,67098.0
+Florida,2013,46036.0
+Georgia,2013,47829.0
+Idaho,2013,46783.0
+Hawaii,2013,68020.0
+Illinois,2013,56210.0
+Indiana,2013,47529.0
+Iowa,2013,52229.0
+Kansas,2013,50972.0
+Kentucky,2013,43399.0
+Louisiana,2013,44164.0
+Maine,2013,46974.0
+Maryland,2013,72483.0
+Massachusetts,2013,66768.0
+Michigan,2013,48273.0
+Minnesota,2013,60702.0
+Alabama,2014,42830.0
+Alaska,2014,71583.0
+Arizona,2014,50068.0
+Arkansas,2014,41262.0
+California,2014,61933.0
+Colorado,2014,61303.0
+Delaware,2014,59716.0
+District of Columbia,2014,71648.0
+Connecticut,2014,70048.0
+Florida,2014,47463.0
+Georgia,2014,49321.0
+Idaho,2014,47861.0
+Hawaii,2014,69592.0
+Illinois,2014,57444.0
+Indiana,2014,49446.0
+Iowa,2014,53712.0
+Kansas,2014,52504.0
+Kentucky,2014,42958.0
+Louisiana,2014,44555.0
+Maine,2014,49462.0
+Maryland,2014,73971.0
+Massachusetts,2014,69160.0
+Michigan,2014,49847.0
+Minnesota,2014,61481.0
+Mississippi,2014,39680.0
+Missouri,2014,48363.0
+Montana,2014,46328.0
+Nebraska,2014,52686.0
+Nevada,2014,51450.0
+New Hampshire,2014,66532.0
+New Jersey,2014,71919.0
+New Mexico,2014,44803.0
+New York,2014,58878.0
+North Carolina,2014,46556.0
+North Dakota,2014,59029.0
+Ohio,2014,49308.0
+Oklahoma,2014,47529.0
+Oregon,2014,51075.0
+Pennsylvania,2014,53234.0
+Rhode Island,2014,54891.0
+South Carolina,2014,45238.0
+South Dakota,2014,50979.0
+Tennessee,2014,44361.0
+Texas,2014,53035.0
+Vermont,2014,54166.0
+Utah,2014,60922.0
+Virginia,2014,64902.0
+Washington,2014,61366.0
+West Virginia,2014,41059.0
+Wisconsin,2014,52622.0
+Wyoming,2014,57055.0
+Puerto Rico,2014,18928.0
+Mississippi,2015,40593.0
+Missouri,2015,50238.0
+Montana,2015,49509.0
+Nebraska,2015,54996.0
+Nevada,2015,52431.0
+New Hampshire,2015,70303.0
+New Jersey,2015,72222.0
+New Mexico,2015,45382.0
+New York,2015,60850.0
+North Carolina,2015,47830.0
+North Dakota,2015,60557.0
+Ohio,2015,51075.0
+Oklahoma,2015,48568.0
+Oregon,2015,54148.0
+Pennsylvania,2015,55702.0
+Rhode Island,2015,58073.0
+South Carolina,2015,47238.0
+South Dakota,2015,53017.0
+Tennessee,2015,47275.0
+Texas,2015,55653.0
+Vermont,2015,56990.0
+Utah,2015,62912.0
+Virginia,2015,66262.0
+Washington,2015,64129.0
+West Virginia,2015,42019.0
+Wisconsin,2015,55638.0
+Wyoming,2015,60214.0
+Puerto Rico,2015,18626.0
+Alabama,2015,44765.0
+Alaska,2015,73355.0
+Arizona,2015,51492.0
+Arkansas,2015,41995.0
+California,2015,64500.0
+Colorado,2015,63909.0
+Delaware,2015,61255.0
+District of Columbia,2015,75628.0
+Connecticut,2015,71346.0
+Florida,2015,49426.0
+Georgia,2015,51244.0
+Idaho,2015,48275.0
+Hawaii,2015,73486.0
+Illinois,2015,59588.0
+Indiana,2015,50532.0
+Iowa,2015,54736.0
+Kansas,2015,53906.0
+Kentucky,2015,45215.0
+Louisiana,2015,45727.0
+Maine,2015,51494.0
+Maryland,2015,75847.0
+Massachusetts,2015,70628.0
+Michigan,2015,51084.0
+Minnesota,2015,63488.0
+Mississippi,2016,41754.0
+Missouri,2016,51746.0
+Montana,2016,50027.0
+Nebraska,2016,56927.0
+Nevada,2016,55180.0
+New Hampshire,2016,70936.0
+New Jersey,2016,76126.0
+New Mexico,2016,46748.0
+New York,2016,62909.0
+North Carolina,2016,50584.0
+North Dakota,2016,60656.0
+Ohio,2016,52334.0
+Oklahoma,2016,49176.0
+Oregon,2016,57532.0
+Pennsylvania,2016,56907.0
+Rhode Island,2016,60596.0
+South Carolina,2016,49501.0
+South Dakota,2016,54467.0
+Tennessee,2016,48547.0
+Texas,2016,56565.0
+Vermont,2016,57677.0
+Utah,2016,65977.0
+Virginia,2016,68114.0
+Washington,2016,67106.0
+West Virginia,2016,43385.0
+Wisconsin,2016,56811.0
+Wyoming,2016,59882.0
+Puerto Rico,2016,20078.0
+Alabama,2016,46257.0
+Alaska,2016,76440.0
+Arizona,2016,53558.0
+Arkansas,2016,44334.0
+California,2016,67739.0
+Colorado,2016,65685.0
+Delaware,2016,61757.0
+District of Columbia,2016,75506.0
+Connecticut,2016,73433.0
+Florida,2016,50860.0
+Georgia,2016,53559.0
+Idaho,2016,51807.0
+Hawaii,2016,74511.0
+Illinois,2016,60960.0
+Indiana,2016,52314.0
+Iowa,2016,56247.0
+Kansas,2016,54935.0
+Kentucky,2016,46659.0
+Louisiana,2016,45146.0
+Maine,2016,53079.0
+Maryland,2016,78945.0
+Massachusetts,2016,75297.0
+Michigan,2016,52492.0
+Minnesota,2016,65599.0
+Mississippi,2017,43529.0
+Missouri,2017,53578.0
+Montana,2017,53386.0
+Nebraska,2017,59970.0
+Nevada,2017,58003.0
+New Hampshire,2017,73381.0
+New Jersey,2017,80088.0
+New Mexico,2017,46744.0
+New York,2017,64894.0
+North Carolina,2017,52752.0
+North Dakota,2017,61843.0
+Ohio,2017,54021.0
+Oklahoma,2017,50051.0
+Oregon,2017,60212.0
+Pennsylvania,2017,59195.0
+Rhode Island,2017,63870.0
+South Carolina,2017,50570.0
+South Dakota,2017,56521.0
+Tennessee,2017,51340.0
+Texas,2017,59206.0
+Vermont,2017,57513.0
+Utah,2017,68358.0
+Virginia,2017,71535.0
+Washington,2017,70979.0
+West Virginia,2017,43469.0
+Wisconsin,2017,59305.0
+Wyoming,2017,60434.0
+Puerto Rico,2017,19343.0
+Alabama,2017,48123.0
+Alaska,2017,73181.0
+Arizona,2017,56581.0
+Arkansas,2017,45869.0
+California,2017,71805.0
+Colorado,2017,69117.0
+Delaware,2017,62852.0
+District of Columbia,2017,82372.0
+Connecticut,2017,74168.0
+Florida,2017,52594.0
+Georgia,2017,56183.0
+Idaho,2017,52225.0
+Hawaii,2017,77765.0
+Illinois,2017,62992.0
+Indiana,2017,54181.0
+Iowa,2017,58570.0
+Kansas,2017,56422.0
+Kentucky,2017,48375.0
+Louisiana,2017,46145.0
+Maine,2017,56277.0
+Maryland,2017,80776.0
+Massachusetts,2017,77385.0
+Michigan,2017,54909.0
+Minnesota,2017,68388.0
+Wisconsin,2018,60773.0
+Wyoming,2018,61584.0
+Puerto Rico,2018,20296.0
+Mississippi,2018,44717.0
+Missouri,2018,54478.0
+Montana,2018,55328.0
+Nebraska,2018,59566.0
+Nevada,2018,58646.0
+New Hampshire,2018,74991.0
+New Jersey,2018,81740.0
+New Mexico,2018,47169.0
+New York,2018,67844.0
+North Carolina,2018,53855.0
+North Dakota,2018,63837.0
+Ohio,2018,56111.0
+Oklahoma,2018,51924.0
+Oregon,2018,63426.0
+Pennsylvania,2018,60905.0
+Rhode Island,2018,64340.0
+South Carolina,2018,52306.0
+South Dakota,2018,56274.0
+Tennessee,2018,52375.0
+Texas,2018,60629.0
+Vermont,2018,60782.0
+Utah,2018,71414.0
+Virginia,2018,72577.0
+Washington,2018,74073.0
+West Virginia,2018,44097.0
+Alabama,2018,49861.0
+Alaska,2018,74346.0
+Arizona,2018,59246.0
+Arkansas,2018,47062.0
+California,2018,75277.0
+Colorado,2018,71953.0
+Delaware,2018,64805.0
+District of Columbia,2018,85203.0
+Connecticut,2018,76348.0
+Florida,2018,55462.0
+Georgia,2018,58756.0
+Idaho,2018,55583.0
+Hawaii,2018,80212.0
+Illinois,2018,65030.0
+Indiana,2018,55746.0
+Iowa,2018,59955.0
+Kansas,2018,58218.0
+Kentucky,2018,50247.0
+Louisiana,2018,47905.0
+Maine,2018,55602.0
+Maryland,2018,83242.0
+Massachusetts,2018,79835.0
+Michigan,2018,56697.0
+Minnesota,2018,70315.0
+Mississippi,2019,45792.0
+Missouri,2019,57409.0
+Montana,2019,57153.0
+Nebraska,2019,63229.0
+Nevada,2019,63276.0
+New Hampshire,2019,77933.0
+New Jersey,2019,85751.0
+New Mexico,2019,51945.0
+New York,2019,72108.0
+North Carolina,2019,57341.0
+North Dakota,2019,64577.0
+Ohio,2019,58642.0
+Oklahoma,2019,54449.0
+Oregon,2019,67058.0
+Pennsylvania,2019,63463.0
+Rhode Island,2019,71169.0
+South Carolina,2019,56227.0
+South Dakota,2019,59533.0
+Tennessee,2019,56071.0
+Texas,2019,64034.0
+Vermont,2019,63001.0
+Utah,2019,75780.0
+Virginia,2019,76456.0
+Washington,2019,78687.0
+West Virginia,2019,48850.0
+Wisconsin,2019,64168.0
+Wyoming,2019,65003.0
+Puerto Rico,2019,20474.0
+Illinois,2019,69187.0
+Georgia,2019,61980.0
+Idaho,2019,60999.0
+Hawaii,2019,83102.0
+Indiana,2019,57603.0
+Iowa,2019,61691.0
+Kansas,2019,62087.0
+Kentucky,2019,52295.0
+Louisiana,2019,51073.0
+Maine,2019,58924.0
+Maryland,2019,86738.0
+Massachusetts,2019,85843.0
+Michigan,2019,59584.0
+Minnesota,2019,74593.0
+Connecticut,2019,78833.0
+Florida,2019,59227.0
+Alabama,2019,51734.0
+Alaska,2019,75463.0
+Arizona,2019,62055.0
+Arkansas,2019,48952.0
+California,2019,80440.0
+Colorado,2019,77127.0
+Delaware,2019,70176.0
+District of Columbia,2019,92266.0
+Alabama,2021,53913.0
+Puerto Rico,2021,22237.0
+Arizona,2021,69056.0
+Arkansas,2021,52528.0
+California,2021,84907.0
+Colorado,2021,82254.0
+Connecticut,2021,83771.0
+Delaware,2021,71091.0
+District of Columbia,2021,90088.0
+Florida,2021,63062.0
+Georgia,2021,66559.0
+Hawaii,2021,84857.0
+Idaho,2021,66474.0
+Illinois,2021,72205.0
+Indiana,2021,62743.0
+Iowa,2021,65600.0
+Kansas,2021,64124.0
+Kentucky,2021,55573.0
+Louisiana,2021,52087.0
+Maine,2021,64767.0
+Maryland,2021,90203.0
+Massachusetts,2021,89645.0
+Michigan,2021,63498.0
+Minnesota,2021,77720.0
+Mississippi,2021,48716.0
+Missouri,2021,61847.0
+Montana,2021,63249.0
+Nebraska,2021,66817.0
+Nevada,2021,66274.0
+New Hampshire,2021,88465.0
+New Jersey,2021,89296.0
+New Mexico,2021,53992.0
+New York,2021,74314.0
+North Carolina,2021,61972.0
+North Dakota,2021,66519.0
+Ohio,2021,62262.0
+Oklahoma,2021,55826.0
+Oregon,2021,71562.0
+Pennsylvania,2021,68957.0
+Rhode Island,2021,74008.0
+South Carolina,2021,59318.0
+South Dakota,2021,66143.0
+Tennessee,2021,59695.0
+Texas,2021,66963.0
+Utah,2021,79449.0
+Vermont,2021,72431.0
+Virginia,2021,80963.0
+Washington,2021,84247.0
+West Virginia,2021,51248.0
+Wisconsin,2021,67125.0
+Wyoming,2021,65204.0
+Alaska,2021,77845.0
+Alabama,2022,59674.0
+Alaska,2022,88121.0
+Arizona,2022,74568.0
+Arkansas,2022,55432.0
+California,2022,91551.0
+Colorado,2022,89302.0
+Connecticut,2022,88429.0
+Delaware,2022,82174.0
+District of Columbia,2022,101027.0
+Florida,2022,69303.0
+Georgia,2022,72837.0
+Hawaii,2022,92458.0
+Idaho,2022,72785.0
+Illinois,2022,76708.0
+Indiana,2022,66785.0
+Iowa,2022,69588.0
+Kansas,2022,68925.0
+Kentucky,2022,59341.0
+Louisiana,2022,55416.0
+Maine,2022,69543.0
+Maryland,2022,94991.0
+Massachusetts,2022,94488.0
+Michigan,2022,66986.0
+Minnesota,2022,82338.0
+Mississippi,2022,52719.0
+Missouri,2022,64811.0
+Montana,2022,67631.0
+Nebraska,2022,69597.0
+Nevada,2022,72333.0
+New Hampshire,2022,89992.0
+New Jersey,2022,96346.0
+New Mexico,2022,59726.0
+New York,2022,79557.0
+North Carolina,2022,67481.0
+North Dakota,2022,71970.0
+Ohio,2022,65720.0
+Oklahoma,2022,59673.0
+Oregon,2022,75657.0
+Pennsylvania,2022,71798.0
+Rhode Island,2022,81854.0
+South Carolina,2022,64115.0
+South Dakota,2022,69728.0
+Tennessee,2022,65254.0
+Texas,2022,72284.0
+Utah,2022,89168.0
+Vermont,2022,73991.0
+Virginia,2022,85873.0
+Washington,2022,91306.0
+West Virginia,2022,54329.0
+Wisconsin,2022,70996.0
+Wyoming,2022,70042.0
+Puerto Rico,2022,24112.0
+Alabama,2023,62212.0
+Alaska,2023,86631.0
+Arizona,2023,77315.0
+Arkansas,2023,58700.0
+California,2023,95521.0
+Colorado,2023,92911.0
+Connecticut,2023,91665.0
+Delaware,2023,81361.0
+District of Columbia,2023,108210.0
+Florida,2023,73311.0
+Georgia,2023,74632.0
+Hawaii,2023,95322.0
+Idaho,2023,74942.0
+Illinois,2023,80306.0
+Indiana,2023,69477.0
+Iowa,2023,71433.0
+Kansas,2023,70333.0
+Kentucky,2023,61118.0
+Louisiana,2023,58229.0
+Maine,2023,73733.0
+Maryland,2023,98678.0
+Massachusetts,2023,99858.0
+Michigan,2023,69183.0
+Minnesota,2023,85086.0
+Mississippi,2023,54203.0
+Missouri,2023,68545.0
+Montana,2023,70804.0
+Nebraska,2023,74590.0
+Nevada,2023,76364.0
+New Hampshire,2023,96838.0
+New Jersey,2023,99781.0
+New Mexico,2023,62268.0
+New York,2023,82095.0
+North Carolina,2023,70804.0
+North Dakota,2023,76525.0
+Ohio,2023,67769.0
+Oklahoma,2023,62138.0
+Oregon,2023,80160.0
+Pennsylvania,2023,73824.0
+Rhode Island,2023,84972.0
+South Carolina,2023,67804.0
+South Dakota,2023,71810.0
+Tennessee,2023,67631.0
+Texas,2023,75780.0
+Utah,2023,93421.0
+Vermont,2023,81211.0
+Virginia,2023,89931.0
+Washington,2023,94605.0
+West Virginia,2023,55948.0
+Wisconsin,2023,74631.0
+Wyoming,2023,72415.0
+Puerto Rico,2023,25621.0

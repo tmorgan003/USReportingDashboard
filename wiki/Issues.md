@@ -1,0 +1,14 @@
+# Issues
+
+[Home](Home.md) · [Architecture](Architecture.md)
+
+Flagged by static pattern matching. 6 active finding(s).
+
+| Severity | Category | File | Line | Summary | Suggested Fix | CWE / OWASP |
+|---|---|---|---|---|---|---|
+| Medium | Possible High-Entropy Secret | `pages/3_Powerball.py` | 54 | A 36-character string with high entropy (4.41 bits/char) was found — could be an API key, token, or credential not caught by keyword matching. | If this is a real credential, move it to an environment variable or secrets manager. If it is a hash, generated ID, or other legitimate random-looking value, this can be disregarded. | CWE-798 — Use of Hard-Coded Credentials (OWASP A07:2021 – Identification and Authentication Failures). Same risk as a keyword-matched hardcoded secret — this one was caught by randomness alone, so confirm by hand before rotating anything. |
+| Low | Possible Dead Code | `pages/1_Air_Quality.py` | 1 | No other scanned file resolves a relative import to this file (real path resolution, including index.js/__init__.py fallback — dynamic imports or consumers outside this repo would not be detected). | Confirm whether this file is still used (check dynamic imports, build tooling, or external consumers) and remove it if not. | — |
+| Low | Possible Dead Code | `pages/2_Electric_Vehicles.py` | 1 | No other scanned file resolves a relative import to this file (real path resolution, including index.js/__init__.py fallback — dynamic imports or consumers outside this repo would not be detected). | Confirm whether this file is still used (check dynamic imports, build tooling, or external consumers) and remove it if not. | — |
+| Low | Possible Dead Code | `pages/3_Powerball.py` | 1 | No other scanned file resolves a relative import to this file (real path resolution, including index.js/__init__.py fallback — dynamic imports or consumers outside this repo would not be detected). | Confirm whether this file is still used (check dynamic imports, build tooling, or external consumers) and remove it if not. | — |
+| Low | Possible Dead Code | `pages/4_Baby_Names.py` | 1 | No other scanned file resolves a relative import to this file (real path resolution, including index.js/__init__.py fallback — dynamic imports or consumers outside this repo would not be detected). | Confirm whether this file is still used (check dynamic imports, build tooling, or external consumers) and remove it if not. | — |
+| Low | Possible Dead Code | `pages/5_Crime.py` | 1 | No other scanned file resolves a relative import to this file (real path resolution, including index.js/__init__.py fallback — dynamic imports or consumers outside this repo would not be detected). | Confirm whether this file is still used (check dynamic imports, build tooling, or external consumers) and remove it if not. | — |

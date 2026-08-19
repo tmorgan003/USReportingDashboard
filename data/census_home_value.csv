@@ -1,0 +1,417 @@
+State,Year,Median Home Value
+Mississippi,2015,112700.0
+Missouri,2015,147800.0
+Montana,2015,209500.0
+Nebraska,2015,141600.0
+Nevada,2015,221400.0
+New Hampshire,2015,244500.0
+New Jersey,2015,322600.0
+New Mexico,2015,164100.0
+New York,2015,293500.0
+North Carolina,2015,160100.0
+North Dakota,2015,180900.0
+Ohio,2015,136400.0
+Oklahoma,2015,126800.0
+Oregon,2015,264100.0
+Pennsylvania,2015,170600.0
+Rhode Island,2015,241000.0
+South Carolina,2015,148600.0
+South Dakota,2015,152800.0
+Tennessee,2015,150600.0
+Texas,2015,152000.0
+Vermont,2015,223700.0
+Utah,2015,234600.0
+Virginia,2015,257800.0
+Washington,2015,284000.0
+West Virginia,2015,112100.0
+Wisconsin,2015,168300.0
+Wyoming,2015,212500.0
+Puerto Rico,2015,114100.0
+Alabama,2015,134100.0
+Alaska,2015,259600.0
+Arizona,2015,194300.0
+Arkansas,2015,120700.0
+California,2015,449100.0
+Colorado,2015,283800.0
+Delaware,2015,240200.0
+District of Columbia,2015,551300.0
+Connecticut,2015,270900.0
+Florida,2015,179800.0
+Georgia,2015,159300.0
+Idaho,2015,176300.0
+Hawaii,2015,566900.0
+Illinois,2015,180300.0
+Indiana,2015,131000.0
+Iowa,2015,136100.0
+Kansas,2015,141200.0
+Kentucky,2015,130000.0
+Louisiana,2015,155600.0
+Maine,2015,180300.0
+Maryland,2015,299800.0
+Massachusetts,2015,352100.0
+Michigan,2015,137500.0
+Minnesota,2015,200000.0
+Mississippi,2016,113900.0
+Missouri,2016,151400.0
+Montana,2016,217200.0
+Nebraska,2016,148100.0
+Nevada,2016,239500.0
+New Hampshire,2016,251100.0
+New Jersey,2016,328200.0
+New Mexico,2016,167500.0
+New York,2016,302400.0
+North Carolina,2016,165400.0
+North Dakota,2016,184100.0
+Ohio,2016,140100.0
+Oklahoma,2016,132200.0
+Oregon,2016,287100.0
+Pennsylvania,2016,174100.0
+Rhode Island,2016,247700.0
+South Carolina,2016,153900.0
+South Dakota,2016,160700.0
+Tennessee,2016,157700.0
+Texas,2016,161500.0
+Vermont,2016,223700.0
+Utah,2016,250300.0
+Virginia,2016,264000.0
+Washington,2016,306400.0
+West Virginia,2016,117900.0
+Wisconsin,2016,173200.0
+Wyoming,2016,209500.0
+Puerto Rico,2016,111900.0
+Alabama,2016,136200.0
+Alaska,2016,267800.0
+Arizona,2016,205900.0
+Arkansas,2016,123300.0
+California,2016,477500.0
+Colorado,2016,314200.0
+Delaware,2016,243400.0
+District of Columbia,2016,576100.0
+Connecticut,2016,274600.0
+Florida,2016,197700.0
+Georgia,2016,166800.0
+Idaho,2016,189400.0
+Hawaii,2016,592000.0
+Illinois,2016,186500.0
+Indiana,2016,134800.0
+Iowa,2016,142300.0
+Kansas,2016,144900.0
+Kentucky,2016,135600.0
+Louisiana,2016,158000.0
+Maine,2016,184700.0
+Maryland,2016,306900.0
+Massachusetts,2016,366900.0
+Michigan,2016,147100.0
+Minnesota,2016,211800.0
+Mississippi,2017,120200.0
+Missouri,2017,156700.0
+Montana,2017,231300.0
+Nebraska,2017,155800.0
+Nevada,2017,258200.0
+New Hampshire,2017,263600.0
+New Jersey,2017,334900.0
+New Mexico,2017,171300.0
+New York,2017,314500.0
+North Carolina,2017,171200.0
+North Dakota,2017,194700.0
+Ohio,2017,144200.0
+Oklahoma,2017,137400.0
+Oregon,2017,319200.0
+Pennsylvania,2017,181200.0
+Rhode Island,2017,257800.0
+South Carolina,2017,161800.0
+South Dakota,2017,167600.0
+Tennessee,2017,167500.0
+Texas,2017,172200.0
+Vermont,2017,226300.0
+Utah,2017,275100.0
+Virginia,2017,273400.0
+Washington,2017,339000.0
+West Virginia,2017,119800.0
+Wisconsin,2017,178900.0
+Wyoming,2017,214300.0
+Puerto Rico,2017,109800.0
+Alabama,2017,141300.0
+Alaska,2017,273100.0
+Arizona,2017,223400.0
+Arkansas,2017,128500.0
+California,2017,509400.0
+Colorado,2017,348900.0
+Delaware,2017,252800.0
+District of Columbia,2017,607200.0
+Connecticut,2017,273100.0
+Florida,2017,214000.0
+Georgia,2017,173700.0
+Idaho,2017,207100.0
+Hawaii,2017,617400.0
+Illinois,2017,195300.0
+Indiana,2017,141100.0
+Iowa,2017,149100.0
+Kansas,2017,150600.0
+Kentucky,2017,141000.0
+Louisiana,2017,162500.0
+Maine,2017,191200.0
+Maryland,2017,312500.0
+Massachusetts,2017,385400.0
+Michigan,2017,155700.0
+Minnesota,2017,224000.0
+Wisconsin,2018,188500.0
+Wyoming,2018,230500.0
+Puerto Rico,2018,110800.0
+Mississippi,2018,123300.0
+Missouri,2018,162600.0
+Montana,2018,249200.0
+Nebraska,2018,161800.0
+Nevada,2018,292200.0
+New Hampshire,2018,270000.0
+New Jersey,2018,344000.0
+New Mexico,2018,174700.0
+New York,2018,325500.0
+North Carolina,2018,180600.0
+North Dakota,2018,198700.0
+Ohio,2018,151100.0
+Oklahoma,2018,140000.0
+Oregon,2018,341800.0
+Pennsylvania,2018,186000.0
+Rhode Island,2018,273800.0
+South Carolina,2018,170800.0
+South Dakota,2018,171500.0
+Tennessee,2018,177500.0
+Texas,2018,186000.0
+Vermont,2018,233100.0
+Utah,2018,303300.0
+Virginia,2018,281700.0
+Washington,2018,373100.0
+West Virginia,2018,121300.0
+Alabama,2018,147900.0
+Alaska,2018,276100.0
+Arizona,2018,241100.0
+Arkansas,2018,133100.0
+California,2018,546800.0
+Colorado,2018,373300.0
+Delaware,2018,255300.0
+District of Columbia,2018,617900.0
+Connecticut,2018,277400.0
+Florida,2018,230600.0
+Georgia,2018,189900.0
+Idaho,2018,233100.0
+Hawaii,2018,631700.0
+Illinois,2018,203400.0
+Indiana,2018,147300.0
+Iowa,2018,152000.0
+Kansas,2018,159400.0
+Kentucky,2018,148100.0
+Louisiana,2018,167300.0
+Maine,2018,197500.0
+Maryland,2018,324800.0
+Massachusetts,2018,400700.0
+Michigan,2018,162500.0
+Minnesota,2018,235400.0
+Mississippi,2019,128200.0
+Missouri,2019,168000.0
+Montana,2019,253600.0
+Nebraska,2019,172700.0
+Nevada,2019,317800.0
+New Hampshire,2019,281400.0
+New Jersey,2019,348800.0
+New Mexico,2019,180900.0
+New York,2019,338700.0
+North Carolina,2019,193200.0
+North Dakota,2019,205400.0
+Ohio,2019,157200.0
+Oklahoma,2019,147000.0
+Oregon,2019,354600.0
+Pennsylvania,2019,192600.0
+Rhode Island,2019,283000.0
+South Carolina,2019,179800.0
+South Dakota,2019,185000.0
+Tennessee,2019,191900.0
+Texas,2019,200400.0
+Vermont,2019,233200.0
+Utah,2019,330300.0
+Virginia,2019,288800.0
+Washington,2019,387600.0
+West Virginia,2019,124600.0
+Wisconsin,2019,197200.0
+Wyoming,2019,235200.0
+Puerto Rico,2019,110300.0
+Illinois,2019,209100.0
+Georgia,2019,202500.0
+Idaho,2019,255200.0
+Hawaii,2019,669200.0
+Indiana,2019,156000.0
+Iowa,2019,158900.0
+Kansas,2019,163200.0
+Kentucky,2019,151700.0
+Louisiana,2019,172100.0
+Maine,2019,200500.0
+Maryland,2019,332500.0
+Massachusetts,2019,418600.0
+Michigan,2019,169600.0
+Minnesota,2019,246700.0
+Connecticut,2019,280700.0
+Florida,2019,245100.0
+Alabama,2019,154000.0
+Alaska,2019,281200.0
+Arizona,2019,255900.0
+Arkansas,2019,136200.0
+California,2019,568500.0
+Colorado,2019,394600.0
+Delaware,2019,261700.0
+District of Columbia,2019,646500.0
+Alabama,2021,172800.0
+Puerto Rico,2021,114100.0
+Arizona,2021,336300.0
+Arkansas,2021,162300.0
+California,2021,648100.0
+Colorado,2021,466200.0
+Connecticut,2021,311500.0
+Delaware,2021,300500.0
+District of Columbia,2021,669900.0
+Florida,2021,290700.0
+Georgia,2021,249700.0
+Hawaii,2021,722500.0
+Idaho,2021,369300.0
+Illinois,2021,231500.0
+Indiana,2021,182400.0
+Iowa,2021,174400.0
+Kansas,2021,183800.0
+Kentucky,2021,173300.0
+Louisiana,2021,192800.0
+Maine,2021,252100.0
+Maryland,2021,370800.0
+Massachusetts,2021,480600.0
+Michigan,2021,199100.0
+Minnesota,2021,285400.0
+Mississippi,2021,145600.0
+Missouri,2021,198300.0
+Montana,2021,322800.0
+Nebraska,2021,204900.0
+Nevada,2021,373000.0
+New Hampshire,2021,345200.0
+New Jersey,2021,389800.0
+New Mexico,2021,214000.0
+New York,2021,368800.0
+North Carolina,2021,236900.0
+North Dakota,2021,224400.0
+Ohio,2021,180200.0
+Oklahoma,2021,168500.0
+Oregon,2021,422700.0
+Pennsylvania,2021,222300.0
+Rhode Island,2021,348100.0
+South Carolina,2021,213500.0
+South Dakota,2021,219900.0
+Tennessee,2021,235200.0
+Texas,2021,237400.0
+Utah,2021,421700.0
+Vermont,2021,271500.0
+Virginia,2021,330600.0
+Washington,2021,485700.0
+West Virginia,2021,143200.0
+Wisconsin,2021,230700.0
+Wyoming,2021,266400.0
+Alaska,2021,304900.0
+Alabama,2022,200900.0
+Alaska,2022,336900.0
+Arizona,2022,402800.0
+Arkansas,2022,179800.0
+California,2022,715900.0
+Colorado,2022,531100.0
+Connecticut,2022,347200.0
+Delaware,2022,337200.0
+District of Columbia,2022,711100.0
+Florida,2022,354100.0
+Georgia,2022,297400.0
+Hawaii,2022,820100.0
+Idaho,2022,432500.0
+Illinois,2022,251600.0
+Indiana,2022,208700.0
+Iowa,2022,194600.0
+Kansas,2022,206600.0
+Kentucky,2022,196300.0
+Louisiana,2022,209200.0
+Maine,2022,290600.0
+Maryland,2022,398100.0
+Massachusetts,2022,534700.0
+Michigan,2022,224400.0
+Minnesota,2022,314600.0
+Mississippi,2022,162500.0
+Missouri,2022,221200.0
+Montana,2022,366400.0
+Nebraska,2022,232400.0
+Nevada,2022,434700.0
+New Hampshire,2022,384700.0
+New Jersey,2022,428900.0
+New Mexico,2022,243100.0
+New York,2022,400400.0
+North Carolina,2022,280600.0
+North Dakota,2022,243100.0
+Ohio,2022,204100.0
+Oklahoma,2022,191700.0
+Oregon,2022,475600.0
+Pennsylvania,2022,245500.0
+Rhode Island,2022,383900.0
+South Carolina,2022,254600.0
+South Dakota,2022,245000.0
+Tennessee,2022,284800.0
+Texas,2022,275400.0
+Utah,2022,499500.0
+Vermont,2022,304700.0
+Virginia,2022,365700.0
+Washington,2022,569500.0
+West Virginia,2022,155100.0
+Wisconsin,2022,252800.0
+Wyoming,2022,292300.0
+Puerto Rico,2022,122200.0
+Alabama,2023,216600.0
+Alaska,2023,347500.0
+Arizona,2023,411200.0
+Arkansas,2023,195700.0
+California,2023,725800.0
+Colorado,2023,550300.0
+Connecticut,2023,367800.0
+Delaware,2023,359700.0
+District of Columbia,2023,715500.0
+Florida,2023,381000.0
+Georgia,2023,323000.0
+Hawaii,2023,846400.0
+Idaho,2023,428600.0
+Illinois,2023,263300.0
+Indiana,2023,225900.0
+Iowa,2023,213300.0
+Kansas,2023,219800.0
+Kentucky,2023,211800.0
+Louisiana,2023,215600.0
+Maine,2023,310700.0
+Maryland,2023,413600.0
+Massachusetts,2023,570800.0
+Michigan,2023,236100.0
+Minnesota,2023,328600.0
+Mississippi,2023,169800.0
+Missouri,2023,233600.0
+Montana,2023,392300.0
+Nebraska,2023,245200.0
+Nevada,2023,441100.0
+New Hampshire,2023,415400.0
+New Jersey,2023,461000.0
+New Mexico,2023,256300.0
+New York,2023,420200.0
+North Carolina,2023,308600.0
+North Dakota,2023,246700.0
+Ohio,2023,220200.0
+Oklahoma,2023,208600.0
+Oregon,2023,484800.0
+Pennsylvania,2023,259900.0
+Rhode Island,2023,411800.0
+South Carolina,2023,272900.0
+South Dakota,2023,268200.0
+Tennessee,2023,307300.0
+Texas,2023,296900.0
+Utah,2023,517700.0
+Vermont,2023,332000.0
+Virginia,2023,382900.0
+Washington,2023,576000.0
+West Virginia,2023,163700.0
+Wisconsin,2023,272500.0
+Wyoming,2023,298700.0
+Puerto Rico,2023,131500.0

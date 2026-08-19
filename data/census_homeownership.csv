@@ -1,0 +1,417 @@
+State,Year,Homeownership Rate
+Mississippi,2015,67.4
+Missouri,2015,66.1
+Montana,2015,66.7
+Nebraska,2015,65.9
+Nevada,2015,54.0
+New Hampshire,2015,70.9
+New Jersey,2015,63.0
+New Mexico,2015,67.5
+New York,2015,53.1
+North Carolina,2015,63.9
+North Dakota,2015,61.7
+Ohio,2015,65.4
+Oklahoma,2015,65.3
+Oregon,2015,61.1
+Pennsylvania,2015,68.7
+Rhode Island,2015,59.0
+South Carolina,2015,68.1
+South Dakota,2015,68.2
+Tennessee,2015,65.8
+Texas,2015,61.1
+Vermont,2015,70.7
+Utah,2015,68.9
+Virginia,2015,65.0
+Washington,2015,62.4
+West Virginia,2015,72.3
+Wisconsin,2015,66.8
+Wyoming,2015,68.0
+Puerto Rico,2015,68.5
+Alabama,2015,67.9
+Alaska,2015,63.9
+Arizona,2015,61.9
+Arkansas,2015,65.2
+California,2015,53.6
+Colorado,2015,63.7
+Delaware,2015,70.8
+District of Columbia,2015,39.9
+Connecticut,2015,66.2
+Florida,2015,63.8
+Georgia,2015,61.8
+Idaho,2015,69.0
+Hawaii,2015,56.6
+Illinois,2015,65.3
+Indiana,2015,68.2
+Iowa,2015,70.7
+Kansas,2015,66.4
+Kentucky,2015,66.3
+Louisiana,2015,64.6
+Maine,2015,71.0
+Maryland,2015,65.9
+Massachusetts,2015,61.7
+Michigan,2015,70.4
+Minnesota,2015,70.9
+Mississippi,2016,67.3
+Missouri,2016,66.1
+Montana,2016,68.0
+Nebraska,2016,65.3
+Nevada,2016,54.9
+New Hampshire,2016,70.1
+New Jersey,2016,63.2
+New Mexico,2016,67.4
+New York,2016,53.3
+North Carolina,2016,64.2
+North Dakota,2016,63.2
+Ohio,2016,65.4
+Oklahoma,2016,64.9
+Oregon,2016,61.7
+Pennsylvania,2016,68.5
+Rhode Island,2016,58.0
+South Carolina,2016,68.6
+South Dakota,2016,67.2
+Tennessee,2016,65.1
+Texas,2016,61.1
+Vermont,2016,69.8
+Utah,2016,69.9
+Virginia,2016,65.3
+Washington,2016,62.5
+West Virginia,2016,72.4
+Wisconsin,2016,66.7
+Wyoming,2016,68.8
+Puerto Rico,2016,68.0
+Alabama,2016,68.5
+Alaska,2016,64.5
+Arizona,2016,63.2
+Arkansas,2016,64.6
+California,2016,53.6
+Colorado,2016,64.8
+Delaware,2016,69.8
+District of Columbia,2016,39.2
+Connecticut,2016,64.8
+Florida,2016,64.1
+Georgia,2016,61.5
+Idaho,2016,68.5
+Hawaii,2016,57.2
+Illinois,2016,65.3
+Indiana,2016,68.3
+Iowa,2016,70.6
+Kansas,2016,65.7
+Kentucky,2016,66.8
+Louisiana,2016,64.3
+Maine,2016,71.9
+Maryland,2016,65.9
+Massachusetts,2016,62.0
+Michigan,2016,70.3
+Minnesota,2016,71.3
+Mississippi,2017,68.5
+Missouri,2017,67.0
+Montana,2017,69.2
+Nebraska,2017,66.3
+Nevada,2017,56.6
+New Hampshire,2017,69.8
+New Jersey,2017,63.8
+New Mexico,2017,67.9
+New York,2017,53.8
+North Carolina,2017,65.4
+North Dakota,2017,63.4
+Ohio,2017,65.8
+Oklahoma,2017,65.5
+Oregon,2017,62.8
+Pennsylvania,2017,68.3
+Rhode Island,2017,60.8
+South Carolina,2017,68.7
+South Dakota,2017,67.7
+Tennessee,2017,65.4
+Texas,2017,62.0
+Vermont,2017,69.5
+Utah,2017,69.9
+Virginia,2017,66.6
+Washington,2017,62.8
+West Virginia,2017,72.5
+Wisconsin,2017,66.6
+Wyoming,2017,70.8
+Puerto Rico,2017,67.3
+Alabama,2017,68.0
+Alaska,2017,63.5
+Arizona,2017,64.7
+Arkansas,2017,65.3
+California,2017,54.8
+Colorado,2017,65.2
+Delaware,2017,70.9
+District of Columbia,2017,42.2
+Connecticut,2017,66.2
+Florida,2017,65.2
+Georgia,2017,62.9
+Idaho,2017,69.7
+Hawaii,2017,58.5
+Illinois,2017,66.2
+Indiana,2017,69.0
+Iowa,2017,71.6
+Kansas,2017,65.9
+Kentucky,2017,66.5
+Louisiana,2017,65.2
+Maine,2017,73.2
+Maryland,2017,66.7
+Massachusetts,2017,62.3
+Michigan,2017,71.3
+Minnesota,2017,71.6
+Wisconsin,2018,67.1
+Wyoming,2018,70.3
+Puerto Rico,2018,67.3
+Mississippi,2018,68.2
+Missouri,2018,66.8
+Montana,2018,67.5
+Nebraska,2018,66.1
+Nevada,2018,56.8
+New Hampshire,2018,71.3
+New Jersey,2018,64.0
+New Mexico,2018,66.2
+New York,2018,53.7
+North Carolina,2018,65.1
+North Dakota,2018,62.5
+Ohio,2018,65.9
+Oklahoma,2018,65.4
+Oregon,2018,62.5
+Pennsylvania,2018,68.6
+Rhode Island,2018,61.8
+South Carolina,2018,69.3
+South Dakota,2018,67.9
+Tennessee,2018,66.2
+Texas,2018,61.7
+Vermont,2018,72.2
+Utah,2018,70.5
+Virginia,2018,65.9
+Washington,2018,62.8
+West Virginia,2018,72.5
+Alabama,2018,68.0
+Alaska,2018,65.6
+Arizona,2018,64.8
+Arkansas,2018,65.8
+California,2018,54.8
+Colorado,2018,65.1
+Delaware,2018,71.0
+District of Columbia,2018,42.3
+Connecticut,2018,65.8
+Florida,2018,65.9
+Georgia,2018,63.8
+Idaho,2018,70.7
+Hawaii,2018,58.3
+Illinois,2018,66.0
+Indiana,2018,68.9
+Iowa,2018,71.3
+Kansas,2018,66.2
+Kentucky,2018,67.4
+Louisiana,2018,65.5
+Maine,2018,71.2
+Maryland,2018,66.9
+Massachusetts,2018,61.8
+Michigan,2018,71.2
+Minnesota,2018,71.5
+Mississippi,2019,67.3
+Missouri,2019,67.1
+Montana,2019,68.9
+Nebraska,2019,66.3
+Nevada,2019,56.6
+New Hampshire,2019,71.0
+New Jersey,2019,63.3
+New Mexico,2019,68.1
+New York,2019,53.5
+North Carolina,2019,65.3
+North Dakota,2019,61.3
+Ohio,2019,66.0
+Oklahoma,2019,65.5
+Oregon,2019,62.9
+Pennsylvania,2019,68.4
+Rhode Island,2019,61.7
+South Carolina,2019,70.3
+South Dakota,2019,67.8
+Tennessee,2019,66.5
+Texas,2019,61.9
+Vermont,2019,70.9
+Utah,2019,70.6
+Virginia,2019,66.1
+Washington,2019,63.1
+West Virginia,2019,73.4
+Wisconsin,2019,67.2
+Wyoming,2019,71.9
+Puerto Rico,2019,68.6
+Illinois,2019,66.0
+Georgia,2019,64.1
+Idaho,2019,71.6
+Hawaii,2019,60.2
+Indiana,2019,69.3
+Iowa,2019,70.5
+Kansas,2019,66.5
+Kentucky,2019,67.0
+Louisiana,2019,66.5
+Maine,2019,72.2
+Maryland,2019,66.8
+Massachusetts,2019,62.2
+Michigan,2019,71.6
+Minnesota,2019,71.9
+Connecticut,2019,65.0
+Florida,2019,66.2
+Alabama,2019,68.8
+Alaska,2019,64.7
+Arizona,2019,65.3
+Arkansas,2019,65.5
+California,2019,54.9
+Colorado,2019,65.9
+Delaware,2019,70.3
+District of Columbia,2019,41.5
+Alabama,2021,70.0
+Puerto Rico,2021,68.7
+Arizona,2021,67.6
+Arkansas,2021,67.0
+California,2021,55.9
+Colorado,2021,66.8
+Connecticut,2021,66.6
+Delaware,2021,72.6
+District of Columbia,2021,41.6
+Florida,2021,67.4
+Georgia,2021,66.0
+Hawaii,2021,62.6
+Idaho,2021,71.9
+Illinois,2021,67.5
+Indiana,2021,71.1
+Iowa,2021,71.9
+Kansas,2021,67.0
+Kentucky,2021,68.7
+Louisiana,2021,67.3
+Maine,2021,74.8
+Maryland,2021,67.8
+Massachusetts,2021,63.2
+Michigan,2021,73.2
+Minnesota,2021,73.0
+Mississippi,2021,69.7
+Missouri,2021,68.8
+Montana,2021,69.5
+Nebraska,2021,67.8
+Nevada,2021,59.1
+New Hampshire,2021,72.5
+New Jersey,2021,64.4
+New Mexico,2021,69.5
+New York,2021,55.4
+North Carolina,2021,66.9
+North Dakota,2021,63.1
+Ohio,2021,67.2
+Oklahoma,2021,65.5
+Oregon,2021,63.8
+Pennsylvania,2021,69.9
+Rhode Island,2021,63.3
+South Carolina,2021,71.8
+South Dakota,2021,69.4
+Tennessee,2021,67.5
+Texas,2021,62.6
+Utah,2021,69.7
+Vermont,2021,72.7
+Virginia,2021,67.6
+Washington,2021,64.0
+West Virginia,2021,75.2
+Wisconsin,2021,68.1
+Wyoming,2021,71.4
+Alaska,2021,66.8
+Alabama,2022,70.2
+Alaska,2022,66.1
+Arizona,2022,67.4
+Arkansas,2022,66.5
+California,2022,55.8
+Colorado,2022,66.4
+Connecticut,2022,66.3
+Delaware,2022,74.1
+District of Columbia,2022,41.0
+Florida,2022,67.2
+Georgia,2022,65.9
+Hawaii,2022,62.6
+Idaho,2022,72.3
+Illinois,2022,67.1
+Indiana,2022,70.8
+Iowa,2022,72.0
+Kansas,2022,67.7
+Kentucky,2022,68.8
+Louisiana,2022,67.6
+Maine,2022,74.1
+Maryland,2022,67.7
+Massachusetts,2022,62.2
+Michigan,2022,73.2
+Minnesota,2022,72.1
+Mississippi,2022,69.9
+Missouri,2022,67.6
+Montana,2022,68.8
+Nebraska,2022,66.0
+Nevada,2022,60.3
+New Hampshire,2022,72.3
+New Jersey,2022,64.6
+New Mexico,2022,70.9
+New York,2022,54.1
+North Carolina,2022,66.7
+North Dakota,2022,65.1
+Ohio,2022,67.3
+Oklahoma,2022,65.4
+Oregon,2022,62.8
+Pennsylvania,2022,69.1
+Rhode Island,2022,63.3
+South Carolina,2022,72.0
+South Dakota,2022,69.6
+Tennessee,2022,67.2
+Texas,2022,62.5
+Utah,2022,71.2
+Vermont,2022,73.7
+Virginia,2022,67.4
+Washington,2022,64.2
+West Virginia,2022,74.5
+Wisconsin,2022,68.1
+Wyoming,2022,72.7
+Puerto Rico,2022,67.4
+Alabama,2023,70.1
+Alaska,2023,66.3
+Arizona,2023,67.7
+Arkansas,2023,66.2
+California,2023,55.9
+Colorado,2023,65.7
+Connecticut,2023,65.7
+Delaware,2023,73.6
+District of Columbia,2023,39.1
+Florida,2023,68.1
+Georgia,2023,66.1
+Hawaii,2023,62.4
+Idaho,2023,72.5
+Illinois,2023,67.4
+Indiana,2023,70.4
+Iowa,2023,71.8
+Kansas,2023,66.7
+Kentucky,2023,68.8
+Louisiana,2023,68.1
+Maine,2023,74.4
+Maryland,2023,67.9
+Massachusetts,2023,62.3
+Michigan,2023,73.7
+Minnesota,2023,72.0
+Mississippi,2023,71.1
+Missouri,2023,68.8
+Montana,2023,69.2
+Nebraska,2023,66.3
+Nevada,2023,60.4
+New Hampshire,2023,72.4
+New Jersey,2023,63.7
+New Mexico,2023,69.3
+New York,2023,54.1
+North Carolina,2023,66.3
+North Dakota,2023,63.7
+Ohio,2023,67.1
+Oklahoma,2023,65.1
+Oregon,2023,63.4
+Pennsylvania,2023,69.5
+Rhode Island,2023,64.0
+South Carolina,2023,72.4
+South Dakota,2023,69.4
+Tennessee,2023,67.3
+Texas,2023,62.6
+Utah,2023,70.1
+Vermont,2023,73.2
+Virginia,2023,67.8
+Washington,2023,63.7
+West Virginia,2023,73.5
+Wisconsin,2023,67.9
+Wyoming,2023,71.2
+Puerto Rico,2023,68.4
